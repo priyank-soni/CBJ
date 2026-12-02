@@ -1,0 +1,25 @@
+{
+  "$schema": "https://json.schemastore.org/template",
+  "author": "barisozy",
+  "classifications": [
+    "Clean Architecture",
+    "Web API",
+    "API",
+    "Aspire"
+  ],
+  "identity": "Barisozy.CleanArchitecture.Template",
+  "name": "Clean Architecture API Solution",
+  "description": "A modern Clean Architecture API solution template.",
+  "shortName": "cleanarch",
+  "sourceName": "CleanArchitecture",
+  "preferNameDirectory": true,
+  "primaryOutputs": [
+    {
+      "path": "CleanArchitecture.slnx"
+    }
+  ],
+  "tags": {
+    "language": "C#",
+    "type": "project"
+  }
+}
